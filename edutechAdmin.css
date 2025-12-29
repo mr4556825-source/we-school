@@ -1,0 +1,58 @@
+ body {
+     background-color: #000;
+     color: #fff;
+     font-family: 'Segoe UI', sans-serif;
+ }
+
+ .main-container {
+     max-width: 900px;
+     margin: 50px auto;
+     padding: 20px;
+ }
+
+ .content-box {
+     background-color: #0a0a0a;
+     border: 1px solid #4a0000;
+     padding: 30px;
+     border-radius: 15px;
+ }
+
+ .nav-pills .nav-link {
+     color: #888;
+     margin: 0 5px;
+ }
+
+ .nav-pills .nav-link.active {
+     background-color: #4a0000 !important;
+     color: #fff !important;
+     border: 1px solid #ff0000;
+ }
+
+ .project-card {
+     background-color: #000;
+     border: 1px solid #4a0000;
+     padding: 20px;
+     border-radius: 10px;
+     margin-bottom: 15px;
+ }
+
+ .btn-winner {
+     background-color: #ffd700;
+     color: #000;
+     font-weight: bold;
+     border: none;
+ }
+
+ .btn-winner:hover {
+     background-color: #ffaa00;
+ }
+
+ .btn-close-reg {
+     background-color: #4a0000;
+     color: white;
+     border: 1px solid #ff0000;
+ }
+
+ .text-dark-red {
+     color: #8b0000;
+ }
